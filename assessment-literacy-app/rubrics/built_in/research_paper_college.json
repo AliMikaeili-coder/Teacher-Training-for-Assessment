@@ -1,0 +1,84 @@
+{
+  "rubric_id": "research_paper_college",
+  "rubric_name": "Research Paper — College / Higher Ed",
+  "context_metadata": {
+    "task_type": "research paper",
+    "grade_or_level": "College / Higher Ed",
+    "subject": "Cross-disciplinary",
+    "expected_length_or_time": "5–15 pages",
+    "special_requirements": "Thesis, scholarly sources, citation style (APA/MLA/Chicago)"
+  },
+  "performance_levels": [
+    { "id": "limited", "name": "Limited" },
+    { "id": "adequate", "name": "Adequate" },
+    { "id": "proficient", "name": "Proficient" },
+    { "id": "advanced", "name": "Advanced" }
+  ],
+  "criteria": [
+    {
+      "id": "thesis",
+      "name": "Thesis and Argument",
+      "weight": 0.2,
+      "descriptors": {
+        "limited": "No clear thesis or argument.",
+        "adequate": "Thesis present but broad or underdeveloped.",
+        "proficient": "Clear thesis; argument is sustained and logical.",
+        "advanced": "Sophisticated thesis; argument is nuanced and well-developed."
+      }
+    },
+    {
+      "id": "sources",
+      "name": "Use of Sources",
+      "weight": 0.25,
+      "descriptors": {
+        "limited": "Insufficient or inappropriate sources; no synthesis.",
+        "adequate": "Adequate sources; limited synthesis or integration.",
+        "proficient": "Relevant, credible sources; integrated into argument.",
+        "advanced": "Strong source selection; sources used to advance and complicate argument."
+      }
+    },
+    {
+      "id": "analysis",
+      "name": "Analysis and Critical Thinking",
+      "weight": 0.25,
+      "descriptors": {
+        "limited": "Summarizes only; no analysis.",
+        "adequate": "Some analysis; may rely on description.",
+        "proficient": "Consistent analysis; evidence interpreted and applied.",
+        "advanced": "Critical, original analysis; multiple perspectives considered."
+      }
+    },
+    {
+      "id": "organization",
+      "name": "Organization and Cohesion",
+      "weight": 0.15,
+      "descriptors": {
+        "limited": "Disorganized; hard to follow.",
+        "adequate": "Basic structure; transitions may be weak.",
+        "proficient": "Logical structure; clear transitions and signposting.",
+        "advanced": "Purposeful structure; argument builds effectively."
+      }
+    },
+    {
+      "id": "citation",
+      "name": "Citation and Academic Integrity",
+      "weight": 0.15,
+      "descriptors": {
+        "limited": "Citation missing or incorrect; integrity concerns.",
+        "adequate": "Citation inconsistent or with errors.",
+        "proficient": "Citation mostly correct; style applied consistently.",
+        "advanced": "Correct citation; sources attributed and integrated with integrity."
+      }
+    }
+  ],
+  "metadata": {
+    "source": "built-in",
+    "created_date": "2025-01-01T00:00:00Z",
+    "modified_date": "2025-01-01T00:00:00Z",
+    "quality_score": 0.91,
+    "notes": "College-level research paper rubric."
+  },
+  "quality_report": "Construct-aligned; 4–6 criteria; observable descriptors.",
+  "warnings": [],
+  "confidence_score": 0.93
+}

@@ -1,0 +1,84 @@
+{
+  "rubric_id": "creative_writing_secondary",
+  "rubric_name": "Creative Writing",
+  "context_metadata": {
+    "task_type": "creative writing (fiction, memoir, or poetry)",
+    "grade_or_level": "College / University",
+    "subject": "English Language Arts",
+    "expected_length_or_time": "2–6 pages or poem set",
+    "special_requirements": "Draft rules, revision; may include dialogue and imagery"
+  },
+  "performance_levels": [
+    { "id": "emerging", "name": "Emerging" },
+    { "id": "developing", "name": "Developing" },
+    { "id": "proficient", "name": "Proficient" },
+    { "id": "distinguished", "name": "Distinguished" }
+  ],
+  "criteria": [
+    {
+      "id": "ideas_originality",
+      "name": "Ideas and Originality",
+      "weight": 0.25,
+      "descriptors": {
+        "emerging": "Ideas are unclear or derivative.",
+        "developing": "Some original ideas; development is limited.",
+        "proficient": "Original ideas with purposeful development.",
+        "distinguished": "Fresh, purposeful ideas; distinctive voice or perspective."
+      }
+    },
+    {
+      "id": "craft",
+      "name": "Craft (Imagery, Dialogue, Detail)",
+      "weight": 0.25,
+      "descriptors": {
+        "emerging": "Little use of imagery, dialogue, or concrete detail.",
+        "developing": "Some imagery or detail; dialogue may be flat.",
+        "proficient": "Effective use of imagery, dialogue, or detail.",
+        "distinguished": "Consistent, purposeful craft; vivid and precise."
+      }
+    },
+    {
+      "id": "structure",
+      "name": "Structure and Pacing",
+      "weight": 0.2,
+      "descriptors": {
+        "emerging": "No clear structure; pacing is off.",
+        "developing": "Basic structure; pacing uneven.",
+        "proficient": "Clear structure; pacing supports the piece.",
+        "distinguished": "Purposeful structure and pacing; form supports meaning."
+      }
+    },
+    {
+      "id": "voice",
+      "name": "Voice and Style",
+      "weight": 0.2,
+      "descriptors": {
+        "emerging": "Voice is absent or inconsistent.",
+        "developing": "Voice present but inconsistent or generic.",
+        "proficient": "Consistent voice; style fits purpose.",
+        "distinguished": "Distinctive voice; style enhances meaning and effect."
+      }
+    },
+    {
+      "id": "conventions",
+      "name": "Conventions",
+      "weight": 0.1,
+      "descriptors": {
+        "emerging": "Frequent errors impede reading.",
+        "developing": "Several errors; meaning generally clear.",
+        "proficient": "Few errors; conventions support readability.",
+        "distinguished": "Control of conventions; may use rule-breaking purposefully."
+      }
+    }
+  ],
+  "metadata": {
+    "source": "built-in",
+    "created_date": "2025-01-01T00:00:00Z",
+    "modified_date": "2025-01-01T00:00:00Z",
+    "quality_score": 0.88,
+    "notes": "Higher education creative writing; fiction, memoir, or poetry."
+  },
+  "quality_report": "Construct-aligned; observable; single construct per criterion.",
+  "warnings": [],
+  "confidence_score": 0.9
+}

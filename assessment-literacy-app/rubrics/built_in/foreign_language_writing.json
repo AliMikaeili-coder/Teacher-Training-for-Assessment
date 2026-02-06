@@ -1,0 +1,82 @@
+{
+  "rubric_id": "foreign_language_writing",
+  "rubric_name": "Foreign Language Writing",
+  "context_metadata": {
+    "task_type": "writing in target language",
+    "grade_or_level": "College / University",
+    "subject": "Foreign Language / L2",
+    "expected_length_or_time": "1–3 pages (task-dependent)",
+    "special_requirements": "Comprehensibility, vocabulary, grammar, task completion"
+  },
+  "performance_levels": [
+    { "id": "novice", "name": "Novice" },
+    { "id": "intermediate", "name": "Intermediate" },
+    { "id": "advanced", "name": "Advanced" },
+    { "id": "superior", "name": "Superior" }
+  ],
+  "criteria": [
+    {
+      "id": "task",
+      "name": "Task Completion",
+      "weight": 0.25,
+      "descriptors": {
+        "novice": "Task not completed or largely off-topic.",
+        "intermediate": "Task partially completed; may drift off-topic.",
+        "advanced": "Task completed; all elements addressed.",
+        "superior": "Task fully completed with elaboration and detail."
+      }
+    },
+    {
+      "id": "comprehensibility",
+      "name": "Comprehensibility",
+      "weight": 0.25,
+      "descriptors": {
+        "novice": "Meaning largely unclear despite effort.",
+        "intermediate": "Main ideas understandable with inference.",
+        "advanced": "Generally clear; minor ambiguity.",
+        "superior": "Clear and easy to follow throughout."
+      }
+    },
+    {
+      "id": "vocabulary",
+      "name": "Vocabulary",
+      "weight": 0.2,
+      "descriptors": {
+        "novice": "Very limited; frequent circumlocution or L1.",
+        "intermediate": "Adequate for topic; some repetition.",
+        "advanced": "Varied vocabulary; appropriate to context.",
+        "superior": "Rich, precise vocabulary; idiomatic where appropriate."
+      }
+    },
+    {
+      "id": "grammar",
+      "name": "Grammar and Syntax",
+      "weight": 0.2,
+      "descriptors": {
+        "novice": "Errors prevent comprehension in places.",
+        "intermediate": "Errors noticeable but meaning often clear.",
+        "advanced": "Generally accurate; errors do not impede.",
+        "superior": "High accuracy; complex structures used effectively."
+      }
+    },
+    {
+      "id": "organization",
+      "name": "Organization and Cohesion",
+      "weight": 0.1,
+      "descriptors": {
+        "novice": "No clear organization.",
+        "intermediate": "Basic organization; connectors limited.",
+        "advanced": "Logical organization; connectors used.",
+        "superior": "Coherent structure; effective transitions."
+      }
+    }
+  ],
+  "metadata": {
+    "source": "built-in",
+    "quality_score": 0.88,
+    "notes": "L2 writing; comprehensibility, vocabulary, grammar."
+  },
+  "quality_report": "Construct-aligned; observable.",
+  "warnings": [],
+  "confidence_score": 0.9
+}

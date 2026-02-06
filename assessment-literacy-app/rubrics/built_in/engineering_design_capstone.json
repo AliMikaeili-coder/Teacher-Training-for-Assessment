@@ -1,0 +1,82 @@
+{
+  "rubric_id": "engineering_design_capstone",
+  "rubric_name": "Engineering Design / Capstone Project",
+  "context_metadata": {
+    "task_type": "engineering design report or capstone",
+    "grade_or_level": "College / University",
+    "subject": "Engineering",
+    "expected_length_or_time": "Report 5–15 pages + appendices",
+    "special_requirements": "Problem definition, design, testing, iteration, documentation"
+  },
+  "performance_levels": [
+    { "id": "does_not_meet", "name": "Does Not Meet" },
+    { "id": "meets", "name": "Meets" },
+    { "id": "exceeds", "name": "Exceeds" },
+    { "id": "exemplary", "name": "Exemplary" }
+  ],
+  "criteria": [
+    {
+      "id": "problem",
+      "name": "Problem Definition and Criteria",
+      "weight": 0.2,
+      "descriptors": {
+        "does_not_meet": "Problem unclear; criteria or constraints missing.",
+        "meets": "Problem stated; criteria and constraints defined.",
+        "exceeds": "Well-defined problem; criteria and constraints justified.",
+        "exemplary": "Problem framed with stakeholder and context; criteria evidence-based."
+      }
+    },
+    {
+      "id": "design",
+      "name": "Design Solution",
+      "weight": 0.25,
+      "descriptors": {
+        "does_not_meet": "Solution not described or not feasible.",
+        "meets": "Solution described with rationale; meets criteria.",
+        "exceeds": "Solution justified; alternatives considered; trade-offs explained.",
+        "exemplary": "Design demonstrates innovation; constraints and ethics considered."
+      }
+    },
+    {
+      "id": "testing",
+      "name": "Testing and Iteration",
+      "weight": 0.25,
+      "descriptors": {
+        "does_not_meet": "No testing or iteration documented.",
+        "meets": "Testing documented; iteration improves design.",
+        "exceeds": "Systematic testing; data used to refine; limitations noted.",
+        "exemplary": "Rigorous validation; uncertainty addressed; future work identified."
+      }
+    },
+    {
+      "id": "communication",
+      "name": "Technical Communication",
+      "weight": 0.2,
+      "descriptors": {
+        "does_not_meet": "Diagrams or text unclear; hard to follow.",
+        "meets": "Clear diagrams and text; procedure understandable.",
+        "exceeds": "Precise communication; format supports replication.",
+        "exemplary": "Publication-ready clarity; audience-appropriate; visuals effective."
+      }
+    },
+    {
+      "id": "conventions",
+      "name": "Conventions and Citation",
+      "weight": 0.1,
+      "descriptors": {
+        "does_not_meet": "Many errors; no citation.",
+        "meets": "Few errors; sources cited where needed.",
+        "exceeds": "Consistent conventions; appropriate citation.",
+        "exemplary": "Professional standard throughout."
+      }
+    }
+  ],
+  "metadata": {
+    "source": "built-in",
+    "quality_score": 0.89,
+    "notes": "Engineering capstone; design-project level names."
+  },
+  "quality_report": "Construct-aligned; observable.",
+  "warnings": [],
+  "confidence_score": 0.91
+}

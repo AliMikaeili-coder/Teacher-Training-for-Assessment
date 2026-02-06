@@ -1,0 +1,82 @@
+{
+  "rubric_id": "economics_essay",
+  "rubric_name": "Economics Essay",
+  "context_metadata": {
+    "task_type": "economics essay or policy analysis",
+    "grade_or_level": "College / University",
+    "subject": "Economics",
+    "expected_length_or_time": "2–5 pages",
+    "special_requirements": "Use of models/graphs where appropriate; clear reasoning"
+  },
+  "performance_levels": [
+    { "id": "limited", "name": "Limited" },
+    { "id": "adequate", "name": "Adequate" },
+    { "id": "proficient", "name": "Proficient" },
+    { "id": "advanced", "name": "Advanced" }
+  ],
+  "criteria": [
+    {
+      "id": "understanding",
+      "name": "Economic Understanding",
+      "weight": 0.3,
+      "descriptors": {
+        "limited": "Concepts incorrect or missing.",
+        "adequate": "Basic concepts present; application weak.",
+        "proficient": "Concepts applied correctly to the question.",
+        "advanced": "Accurate use of concepts; nuance and trade-offs addressed."
+      }
+    },
+    {
+      "id": "argument",
+      "name": "Argument and Reasoning",
+      "weight": 0.25,
+      "descriptors": {
+        "limited": "No clear argument or reasoning.",
+        "adequate": "Argument present but underdeveloped.",
+        "proficient": "Clear argument with logical reasoning.",
+        "advanced": "Well-developed argument; counterarguments considered."
+      }
+    },
+    {
+      "id": "evidence",
+      "name": "Evidence and Examples",
+      "weight": 0.2,
+      "descriptors": {
+        "limited": "No or irrelevant evidence.",
+        "adequate": "Some evidence; connection to argument weak.",
+        "proficient": "Relevant evidence supports argument.",
+        "advanced": "Varied evidence; data or examples used effectively."
+      }
+    },
+    {
+      "id": "models",
+      "name": "Use of Models / Graphs",
+      "weight": 0.15,
+      "descriptors": {
+        "limited": "Models/graphs missing or misused.",
+        "adequate": "Models/graphs present but not explained.",
+        "proficient": "Models or graphs used and explained.",
+        "advanced": "Models/graphs integrated into argument; labeled and accurate."
+      }
+    },
+    {
+      "id": "communication",
+      "name": "Clarity and Conventions",
+      "weight": 0.1,
+      "descriptors": {
+        "limited": "Unclear; many errors.",
+        "adequate": "Generally clear; several errors.",
+        "proficient": "Clear; few errors; citation when needed.",
+        "advanced": "Precise; conventions support argument."
+      }
+    }
+  ],
+  "metadata": {
+    "source": "built-in",
+    "quality_score": 0.89,
+    "notes": "Economics essay; concepts, argument, evidence, models."
+  },
+  "quality_report": "Construct-aligned; observable.",
+  "warnings": [],
+  "confidence_score": 0.9
+}

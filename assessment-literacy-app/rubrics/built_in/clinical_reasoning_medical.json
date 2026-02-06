@@ -1,0 +1,71 @@
+{
+  "rubric_id": "clinical_reasoning_medical",
+  "rubric_name": "Clinical Reasoning / Medical",
+  "context_metadata": {
+    "task_type": "clinical reasoning or case analysis",
+    "grade_or_level": "College / University (Medical or Health)",
+    "subject": "Medicine / Health Sciences",
+    "expected_length_or_time": "2–5 pages",
+    "special_requirements": "Differential diagnosis, evidence, patient safety; no real identifiers"
+  },
+  "performance_levels": [
+    { "id": "novice", "name": "Novice" },
+    { "id": "competent", "name": "Competent" },
+    { "id": "proficient", "name": "Proficient" },
+    { "id": "expert", "name": "Expert" }
+  ],
+  "criteria": [
+    {
+      "id": "history_findings",
+      "name": "History and Findings",
+      "weight": 0.2,
+      "descriptors": {
+        "novice": "Key history or findings missed or misinterpreted.",
+        "competent": "Relevant history and findings identified.",
+        "proficient": "Relevant information synthesized; priorities clear.",
+        "expert": "Comprehensive synthesis; red flags and context considered."
+      }
+    },
+    {
+      "id": "reasoning",
+      "name": "Clinical Reasoning",
+      "weight": 0.35,
+      "descriptors": {
+        "novice": "Reasoning absent or seriously flawed.",
+        "competent": "Differential and rationale present; some gaps.",
+        "proficient": "Logical differential; evidence supports reasoning.",
+        "expert": "Sophisticated reasoning; uncertainty and alternatives addressed."
+      }
+    },
+    {
+      "id": "plan",
+      "name": "Assessment and Plan",
+      "weight": 0.25,
+      "descriptors": {
+        "novice": "Plan missing or unsafe.",
+        "competent": "Plan present; may be incomplete or not prioritized.",
+        "proficient": "Appropriate plan; follow-up and safety considered.",
+        "expert": "Plan is prioritized, evidence-based, and patient-centered."
+      }
+    },
+    {
+      "id": "communication",
+      "name": "Professional Communication",
+      "weight": 0.2,
+      "descriptors": {
+        "novice": "Unclear; terminology or format wrong.",
+        "competent": "Generally clear; some convention errors.",
+        "proficient": "Clear; appropriate terminology; confidentiality maintained.",
+        "expert": "Precise, professional; supports clinical use."
+      }
+    }
+  ],
+  "metadata": {
+    "source": "built-in",
+    "quality_score": 0.9,
+    "notes": "Clinical reasoning; novice-to-expert level names."
+  },
+  "quality_report": "Construct-aligned; observable.",
+  "warnings": [],
+  "confidence_score": 0.91
+}

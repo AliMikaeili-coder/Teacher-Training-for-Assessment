@@ -1,0 +1,82 @@
+{
+  "rubric_id": "art_design_critique",
+  "rubric_name": "Art / Design Critique",
+  "context_metadata": {
+    "task_type": "visual art or design critique / analysis",
+    "grade_or_level": "College / University",
+    "subject": "Art / Design",
+    "expected_length_or_time": "1–3 pages or oral + written",
+    "special_requirements": "Describe, analyze, interpret, judge; use of formal vocabulary"
+  },
+  "performance_levels": [
+    { "id": "beginning", "name": "Beginning" },
+    { "id": "developing", "name": "Developing" },
+    { "id": "proficient", "name": "Proficient" },
+    { "id": "accomplished", "name": "Accomplished" }
+  ],
+  "criteria": [
+    {
+      "id": "description",
+      "name": "Description",
+      "weight": 0.25,
+      "descriptors": {
+        "beginning": "Little or no objective description of the work.",
+        "developing": "Partial description; important elements missed.",
+        "proficient": "Accurate description of formal elements and subject.",
+        "accomplished": "Thorough, precise description; media and context noted."
+      }
+    },
+    {
+      "id": "analysis",
+      "name": "Analysis",
+      "weight": 0.25,
+      "descriptors": {
+        "beginning": "No analysis of how elements work together.",
+        "developing": "Some analysis; underdeveloped or vague.",
+        "proficient": "Analysis of composition, technique, and effect.",
+        "accomplished": "Detailed analysis; connects form to possible meaning."
+      }
+    },
+    {
+      "id": "interpretation",
+      "name": "Interpretation",
+      "weight": 0.25,
+      "descriptors": {
+        "beginning": "No interpretation or unsupported claim.",
+        "developing": "Interpretation present but not supported by evidence.",
+        "proficient": "Interpretation supported by description and analysis.",
+        "accomplished": "Nuanced interpretation; considers context and viewer."
+      }
+    },
+    {
+      "id": "judgment",
+      "name": "Judgment / Evaluation",
+      "weight": 0.15,
+      "descriptors": {
+        "beginning": "No evaluation or purely subjective.",
+        "developing": "Evaluation stated but criteria unclear.",
+        "proficient": "Evaluation with stated criteria; linked to analysis.",
+        "accomplished": "Evaluative criteria clear; judgment is reasoned and balanced."
+      }
+    },
+    {
+      "id": "vocabulary",
+      "name": "Use of Vocabulary and Conventions",
+      "weight": 0.1,
+      "descriptors": {
+        "beginning": "No use of discipline vocabulary.",
+        "developing": "Some terms; used incorrectly or vaguely.",
+        "proficient": "Appropriate use of formal and technical terms.",
+        "accomplished": "Precise vocabulary; conventions support clarity."
+      }
+    }
+  ],
+  "metadata": {
+    "source": "built-in",
+    "quality_score": 0.89,
+    "notes": "Art/design critique; describe, analyze, interpret, judge."
+  },
+  "quality_report": "Construct-aligned; observable.",
+  "warnings": [],
+  "confidence_score": 0.9
+}

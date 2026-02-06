@@ -1,0 +1,71 @@
+{
+  "rubric_id": "legal_writing_higher_ed",
+  "rubric_name": "Legal Writing / Memo or Brief",
+  "context_metadata": {
+    "task_type": "legal memo or brief",
+    "grade_or_level": "College / University (Law)",
+    "subject": "Law",
+    "expected_length_or_time": "3–10 pages",
+    "special_requirements": "IRAC/CRAC; authority; clear rule application"
+  },
+  "performance_levels": [
+    { "id": "unacceptable", "name": "Unacceptable" },
+    { "id": "acceptable", "name": "Acceptable" },
+    { "id": "good", "name": "Good" },
+    { "id": "excellent", "name": "Excellent" }
+  ],
+  "criteria": [
+    {
+      "id": "issue_rule",
+      "name": "Issue and Rule",
+      "weight": 0.25,
+      "descriptors": {
+        "unacceptable": "Issue or rule missing or incorrect.",
+        "acceptable": "Issue and rule stated but unclear or incomplete.",
+        "good": "Issue and rule clearly stated; authority cited.",
+        "excellent": "Precise framing; rule synthesized from authority."
+      }
+    },
+    {
+      "id": "application",
+      "name": "Application / Analysis",
+      "weight": 0.35,
+      "descriptors": {
+        "unacceptable": "No application or analysis.",
+        "acceptable": "Application present but superficial or off-point.",
+        "good": "Facts applied to rule; analysis supports conclusion.",
+        "excellent": "Thorough application; counterarguments addressed."
+      }
+    },
+    {
+      "id": "conclusion",
+      "name": "Conclusion",
+      "weight": 0.2,
+      "descriptors": {
+        "unacceptable": "No conclusion or conclusion unsupported.",
+        "acceptable": "Conclusion stated but weakly supported.",
+        "good": "Conclusion follows from analysis.",
+        "excellent": "Conclusion is clear, qualified where appropriate."
+      }
+    },
+    {
+      "id": "conventions",
+      "name": "Legal Conventions and Citation",
+      "weight": 0.2,
+      "descriptors": {
+        "unacceptable": "Citation wrong or missing; format poor.",
+        "acceptable": "Citation present but inconsistent.",
+        "good": "Citation and format mostly correct.",
+        "excellent": "Bluebook or required style; consistent and correct."
+      }
+    }
+  ],
+  "metadata": {
+    "source": "built-in",
+    "quality_score": 0.89,
+    "notes": "Legal writing; professional-level names."
+  },
+  "quality_report": "Construct-aligned; observable.",
+  "warnings": [],
+  "confidence_score": 0.9
+}

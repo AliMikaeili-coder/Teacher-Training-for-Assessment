@@ -1,0 +1,77 @@
+{
+  "rubric_id": "writing_analytic_clarity_org_mechanics",
+  "rubric_name": "Analytic Writing Rubric: Clarity, Organization, Mechanics",
+  "context_metadata": {
+    "task_type": "written composition/essay",
+    "subject": "English Language Arts / Writing",
+    "grade_level": "not specified",
+    "notes": "Rubric emphasizes thesis clarity/support, organization/sequence, and mechanics."
+  },
+  "performance_levels": [
+    {
+      "id": "4",
+      "name": "Exemplary"
+    },
+    {
+      "id": "3",
+      "name": "Proficient"
+    },
+    {
+      "id": "2",
+      "name": "Developing"
+    },
+    {
+      "id": "1",
+      "name": "Needs Improvement"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "clarity_thesis_support",
+      "name": "Clarity (Thesis supported by relevant information and ideas)",
+      "weight": 60,
+      "descriptors": {
+        "4": "The central purpose/thesis is clear and specific. Supporting ideas are consistently focused on the thesis. Details are relevant and add depth (e.g., explanations, examples, or evidence that strengthen the main point).",
+        "3": "The central purpose/thesis is clear. Most ideas are focused in a way that supports the thesis. Relevant details illustrate the author\u2019s points, though some may be less developed or less precise than at the exemplary level.",
+        "2": "The central purpose/thesis is identifiable but may be broad or unevenly stated. Some ideas only partially support the thesis or drift from it. Support is limited, general, or inconsistently relevant.",
+        "1": "The purpose/thesis is unclear or missing. Many ideas do not support a central claim. Thoughts appear disconnected, with minimal relevant support for an overall point."
+      }
+    },
+    {
+      "id": "organization_sequencing",
+      "name": "Organization (Sequencing of elements/ideas)",
+      "weight": 20,
+      "descriptors": {
+        "4": "Information and ideas are presented in a logical sequence that flows smoothly and is easy to follow from beginning to end. Transitions and paragraphing (or sectioning) clearly guide the reader through the argument.",
+        "3": "Information and ideas are presented in a logical sequence that the reader can follow with little difficulty. Transitions and paragraphing generally support the flow, with minor lapses that do not impede understanding.",
+        "2": "Information and ideas are presented in an order that is sometimes unclear. The main thread can usually be followed, but transitions, paragraphing, or sequencing are inconsistent and occasionally disrupt understanding.",
+        "1": "Information and ideas are poorly sequenced, making it difficult to follow the overall argument. Transitions and paragraphing are missing or ineffective, and the reader cannot reliably determine how points connect."
+      }
+    },
+    {
+      "id": "mechanics_grammar_spelling",
+      "name": "Mechanics (Correctness of grammar and spelling)",
+      "weight": 20,
+      "descriptors": {
+        "4": "Writing is free of grammar and spelling errors, or contains only minor errors that do not distract from readability.",
+        "3": "Occasional grammar or spelling errors are present, but they cause little interruption to readability.",
+        "2": "Frequent grammar or spelling errors distract from the writing and affect readability.",
+        "1": "Numerous grammar or spelling errors significantly interfere with readability."
+      }
+    }
+  ],
+  "quality_report": "Validated for analytic structure and alignment to stated constructs (clarity/thesis support, organization/sequence, mechanics). Descriptors are observable and show developmental progression across four levels. Weights preserved from source (60/20/20). Reliability supports: level distinctions clarified (e.g., focus consistency, relevance/depth, sequencing/flow) to reduce scorer ambiguity; recommend scorer calibration with anchor papers for each level per criterion.",
+  "warnings": [
+    "Grade level, genre, and length requirements are unspecified; consider adding task-specific expectations (e.g., argument vs. narrative, required evidence types) to improve scoring validity.",
+    "Mechanics descriptors rely on frequency terms (e.g., occasional/frequent/numerous); for higher inter-rater reliability, define approximate thresholds (e.g., errors per page) or provide annotated exemplars.",
+    "Clarity criterion includes multiple related indicators (thesis clarity, focus, relevance, depth). If scoring disputes arise, consider splitting into two criteria (Thesis/Focus and Support/Evidence) while keeping total criteria within 4\u20136."
+  ],
+  "confidence_score": 0.86,
+  "metadata": {
+    "created_date": "2026-02-05T16:09:00Z",
+    "version_history": [],
+    "modified_date": "2026-02-05T16:09:00Z",
+    "source": "custom",
+    "import_filename": "Screenshot 2026-02-05 at 9.06.40\u202fAM.png"
+  }
+}

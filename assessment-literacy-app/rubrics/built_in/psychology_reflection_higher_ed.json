@@ -1,0 +1,82 @@
+{
+  "rubric_id": "psychology_reflection_higher_ed",
+  "rubric_name": "Psychology Reflection / Applied — Higher Ed",
+  "context_metadata": {
+    "task_type": "reflection or applied analysis",
+    "grade_or_level": "College / University",
+    "subject": "Psychology",
+    "expected_length_or_time": "2–4 pages",
+    "special_requirements": "Link theory to observation or experience; ethical consideration"
+  },
+  "performance_levels": [
+    { "id": "f", "name": "F" },
+    { "id": "c", "name": "C" },
+    { "id": "b", "name": "B" },
+    { "id": "a", "name": "A" }
+  ],
+  "criteria": [
+    {
+      "id": "theory",
+      "name": "Use of Theory/Concepts",
+      "weight": 0.3,
+      "descriptors": {
+        "f": "No or incorrect use of course concepts.",
+        "c": "Concepts mentioned but not applied accurately.",
+        "b": "Concepts applied correctly to situation or experience.",
+        "a": "Concepts applied with nuance; multiple perspectives considered."
+      }
+    },
+    {
+      "id": "analysis",
+      "name": "Critical Reflection",
+      "weight": 0.3,
+      "descriptors": {
+        "f": "No reflection; description only.",
+        "c": "Some reflection; analysis superficial.",
+        "b": "Reflection links experience to theory; analysis is clear.",
+        "a": "Critical reflection; assumptions and limitations considered."
+      }
+    },
+    {
+      "id": "evidence",
+      "name": "Evidence and Examples",
+      "weight": 0.2,
+      "descriptors": {
+        "f": "No supporting evidence or examples.",
+        "c": "Examples vague or not clearly linked.",
+        "b": "Relevant examples support analysis.",
+        "a": "Specific examples; evidence strengthens argument."
+      }
+    },
+    {
+      "id": "ethics",
+      "name": "Ethical Awareness",
+      "weight": 0.1,
+      "descriptors": {
+        "f": "No attention to ethics or confidentiality.",
+        "c": "Ethics mentioned but not applied.",
+        "b": "Ethical considerations addressed appropriately.",
+        "a": "Ethics integrated; confidentiality and bias considered."
+      }
+    },
+    {
+      "id": "communication",
+      "name": "Clarity and Conventions",
+      "weight": 0.1,
+      "descriptors": {
+        "f": "Unclear; many errors.",
+        "c": "Generally clear; several errors.",
+        "b": "Clear; few errors; citation when needed.",
+        "a": "Precise; conventions support readability."
+      }
+    }
+  ],
+  "metadata": {
+    "source": "built-in",
+    "quality_score": 0.9,
+    "notes": "Psychology reflection / applied; theory and ethics."
+  },
+  "quality_report": "Construct-aligned; observable.",
+  "warnings": [],
+  "confidence_score": 0.91
+}

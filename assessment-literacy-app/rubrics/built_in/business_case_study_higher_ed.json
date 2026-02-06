@@ -1,0 +1,82 @@
+{
+  "rubric_id": "business_case_study_higher_ed",
+  "rubric_name": "Business Case Study Analysis — Higher Ed",
+  "context_metadata": {
+    "task_type": "business case study analysis",
+    "grade_or_level": "College / University",
+    "subject": "Business",
+    "expected_length_or_time": "3–6 pages",
+    "special_requirements": "Problem identification, analysis, alternatives, recommendation"
+  },
+  "performance_levels": [
+    { "id": "below_expectation", "name": "Below Expectation" },
+    { "id": "meets_expectation", "name": "Meets Expectation" },
+    { "id": "exceeds_expectation", "name": "Exceeds Expectation" },
+    { "id": "exemplary", "name": "Exemplary" }
+  ],
+  "criteria": [
+    {
+      "id": "problem",
+      "name": "Problem Identification",
+      "weight": 0.2,
+      "descriptors": {
+        "below_expectation": "Problem not identified or misidentified.",
+        "meets_expectation": "Problem stated but not clearly or completely.",
+        "exceeds_expectation": "Key problem(s) clearly identified; context given.",
+        "exemplary": "Problem framed precisely; stakeholder and context considered."
+      }
+    },
+    {
+      "id": "analysis",
+      "name": "Analysis",
+      "weight": 0.3,
+      "descriptors": {
+        "below_expectation": "No analysis or analysis irrelevant.",
+        "meets_expectation": "Superficial analysis; tools or frameworks missing.",
+        "exceeds_expectation": "Relevant frameworks or tools applied; analysis supports argument.",
+        "exemplary": "Rigorous analysis; multiple perspectives; evidence used effectively."
+      }
+    },
+    {
+      "id": "alternatives",
+      "name": "Alternatives and Recommendation",
+      "weight": 0.25,
+      "descriptors": {
+        "below_expectation": "No alternatives or recommendation.",
+        "meets_expectation": "Alternatives or recommendation vague or unsupported.",
+        "exceeds_expectation": "Alternatives considered; recommendation is clear and supported.",
+        "exemplary": "Alternatives evaluated; recommendation is justified and actionable."
+      }
+    },
+    {
+      "id": "evidence",
+      "name": "Use of Case Evidence",
+      "weight": 0.15,
+      "descriptors": {
+        "below_expectation": "Little or no use of case material.",
+        "meets_expectation": "Case cited but not integrated into analysis.",
+        "exceeds_expectation": "Case evidence used to support analysis and recommendation.",
+        "exemplary": "Case evidence used precisely; gaps or assumptions noted."
+      }
+    },
+    {
+      "id": "communication",
+      "name": "Clarity and Professional Conventions",
+      "weight": 0.1,
+      "descriptors": {
+        "below_expectation": "Unclear; many errors.",
+        "meets_expectation": "Generally clear; several errors.",
+        "exceeds_expectation": "Clear, professional; few errors.",
+        "exemplary": "Concise, professional; format supports usability."
+      }
+    }
+  ],
+  "metadata": {
+    "source": "built-in",
+    "quality_score": 0.9,
+    "notes": "Business case study; problem, analysis, recommendation."
+  },
+  "quality_report": "Construct-aligned; observable.",
+  "warnings": [],
+  "confidence_score": 0.91
+}

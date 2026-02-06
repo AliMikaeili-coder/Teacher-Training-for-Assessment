@@ -1,0 +1,84 @@
+{
+  "rubric_id": "lab_report_science",
+  "rubric_name": "Science Lab Report",
+  "context_metadata": {
+    "task_type": "lab report",
+    "grade_or_level": "College / University",
+    "subject": "Science",
+    "expected_length_or_time": "2–4 pages",
+    "special_requirements": "Hypothesis, method, data, analysis, conclusion"
+  },
+  "performance_levels": [
+    { "id": "incomplete", "name": "Incomplete" },
+    { "id": "partial", "name": "Partial" },
+    { "id": "adequate", "name": "Adequate" },
+    { "id": "strong", "name": "Strong" }
+  ],
+  "criteria": [
+    {
+      "id": "hypothesis",
+      "name": "Hypothesis and Purpose",
+      "weight": 0.2,
+      "descriptors": {
+        "incomplete": "No hypothesis or purpose stated.",
+        "partial": "Hypothesis or purpose unclear or not testable.",
+        "adequate": "Clear, testable hypothesis; purpose stated.",
+        "strong": "Precise hypothesis; purpose linked to question and design."
+      }
+    },
+    {
+      "id": "method",
+      "name": "Procedure and Methods",
+      "weight": 0.2,
+      "descriptors": {
+        "incomplete": "Procedure missing or not understandable.",
+        "partial": "Procedure described but steps unclear or incomplete.",
+        "adequate": "Steps are clear and repeatable; materials noted.",
+        "strong": "Detailed, repeatable procedure; variables and controls clear."
+      }
+    },
+    {
+      "id": "data",
+      "name": "Data and Observations",
+      "weight": 0.25,
+      "descriptors": {
+        "incomplete": "No data or observations recorded.",
+        "partial": "Some data; incomplete or disorganized.",
+        "adequate": "Data recorded; organized; units and labels present.",
+        "strong": "Complete, organized data; tables/graphs used appropriately."
+      }
+    },
+    {
+      "id": "analysis",
+      "name": "Analysis and Conclusion",
+      "weight": 0.25,
+      "descriptors": {
+        "incomplete": "No analysis or conclusion.",
+        "partial": "Conclusion not supported by data.",
+        "adequate": "Conclusion addresses hypothesis; supported by data.",
+        "strong": "Conclusion with reasoning; limitations and next steps considered."
+      }
+    },
+    {
+      "id": "communication",
+      "name": "Scientific Communication",
+      "weight": 0.1,
+      "descriptors": {
+        "incomplete": "Report difficult to follow; many errors.",
+        "partial": "Readable but unclear in places.",
+        "adequate": "Clear language; scientific terms used correctly.",
+        "strong": "Precise scientific language; format supports clarity."
+      }
+    }
+  ],
+  "metadata": {
+    "source": "built-in",
+    "created_date": "2025-01-01T00:00:00Z",
+    "modified_date": "2025-01-01T00:00:00Z",
+    "quality_score": 0.9,
+    "notes": "Science lab report; hypothesis through conclusion."
+  },
+  "quality_report": "Construct-aligned; observable; single construct per criterion.",
+  "warnings": [],
+  "confidence_score": 0.94
+}

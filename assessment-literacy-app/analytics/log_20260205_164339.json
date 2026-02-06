@@ -1,0 +1,17 @@
+{
+  "log_id": "log_20260205_164339",
+  "timestamp": "2026-02-05T16:43:39.336589Z",
+  "rubric_id": "writing_analytic_clarity_org_mechanics",
+  "rubric_version": "current",
+  "model_name": "gpt-5.2",
+  "temperature": 0.4,
+  "seed": null,
+  "writing_length": 726,
+  "per_criterion_scores": {
+    "issue_rule": "unacceptable",
+    "application": "unacceptable",
+    "conclusion": "unacceptable",
+    "conventions": "unacceptable"
+  },
+  "overall_score": "unacceptable"
+}

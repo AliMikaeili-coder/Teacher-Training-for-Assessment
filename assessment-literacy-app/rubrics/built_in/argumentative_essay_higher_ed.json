@@ -1,0 +1,82 @@
+{
+  "rubric_id": "argumentative_essay_higher_ed",
+  "rubric_name": "Argumentative Essay — Higher Ed",
+  "context_metadata": {
+    "task_type": "argumentative essay",
+    "grade_or_level": "College / University",
+    "subject": "Humanities / Social Sciences",
+    "expected_length_or_time": "3–6 pages",
+    "special_requirements": "Thesis, counterclaim, scholarly tone, citation (APA/MLA/Chicago)"
+  },
+  "performance_levels": [
+    { "id": "developing", "name": "Developing" },
+    { "id": "proficient", "name": "Proficient" },
+    { "id": "advanced", "name": "Advanced" },
+    { "id": "distinguished", "name": "Distinguished" }
+  ],
+  "criteria": [
+    {
+      "id": "thesis",
+      "name": "Thesis and Argument",
+      "weight": 0.2,
+      "descriptors": {
+        "developing": "No clear thesis or argument.",
+        "proficient": "Thesis present but vague or not arguable.",
+        "advanced": "Clear, arguable thesis; argument sustained.",
+        "distinguished": "Precise thesis; argument nuanced and well-developed."
+      }
+    },
+    {
+      "id": "evidence",
+      "name": "Evidence and Reasoning",
+      "weight": 0.25,
+      "descriptors": {
+        "developing": "Little or no evidence; no reasoning.",
+        "proficient": "Some evidence; weak or unclear reasoning.",
+        "advanced": "Sufficient, relevant evidence with logical reasoning.",
+        "distinguished": "Varied, credible evidence; sophisticated reasoning."
+      }
+    },
+    {
+      "id": "counterclaim",
+      "name": "Counterclaim and Rebuttal",
+      "weight": 0.2,
+      "descriptors": {
+        "developing": "No counterclaim addressed.",
+        "proficient": "Counterclaim mentioned but not rebutted.",
+        "advanced": "Counterclaim presented and rebutted.",
+        "distinguished": "Counterclaim integrated; rebuttal strengthens argument."
+      }
+    },
+    {
+      "id": "organization",
+      "name": "Organization and Cohesion",
+      "weight": 0.2,
+      "descriptors": {
+        "developing": "No clear structure.",
+        "proficient": "Basic structure; transitions weak.",
+        "advanced": "Logical structure; effective transitions.",
+        "distinguished": "Purposeful structure; seamless flow."
+      }
+    },
+    {
+      "id": "conventions",
+      "name": "Conventions and Citation",
+      "weight": 0.15,
+      "descriptors": {
+        "developing": "Frequent errors; no or incorrect citations.",
+        "proficient": "Several errors; inconsistent citation.",
+        "advanced": "Few errors; citations mostly correct.",
+        "distinguished": "Consistent control; correct citation."
+      }
+    }
+  ],
+  "metadata": {
+    "source": "built-in",
+    "quality_score": 0.9,
+    "notes": "College/university argumentative essay."
+  },
+  "quality_report": "Construct-aligned; observable descriptors.",
+  "warnings": [],
+  "confidence_score": 0.93
+}

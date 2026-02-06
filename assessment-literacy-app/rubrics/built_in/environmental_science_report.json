@@ -1,0 +1,82 @@
+{
+  "rubric_id": "environmental_science_report",
+  "rubric_name": "Environmental Science Report",
+  "context_metadata": {
+    "task_type": "environmental science report or case study",
+    "grade_or_level": "College / University",
+    "subject": "Environmental Science",
+    "expected_length_or_time": "3–8 pages",
+    "special_requirements": "Scientific method, data, systems thinking, implications"
+  },
+  "performance_levels": [
+    { "id": "incomplete", "name": "Incomplete" },
+    { "id": "partial", "name": "Partial" },
+    { "id": "satisfactory", "name": "Satisfactory" },
+    { "id": "strong", "name": "Strong" }
+  ],
+  "criteria": [
+    {
+      "id": "question_method",
+      "name": "Question and Method",
+      "weight": 0.2,
+      "descriptors": {
+        "incomplete": "Question or method missing.",
+        "partial": "Question stated; method unclear or incomplete.",
+        "satisfactory": "Clear question; method is appropriate and described.",
+        "strong": "Question is focused; method is rigorous and justified."
+      }
+    },
+    {
+      "id": "data_analysis",
+      "name": "Data and Analysis",
+      "weight": 0.3,
+      "descriptors": {
+        "incomplete": "No data or analysis.",
+        "partial": "Data present; analysis superficial.",
+        "satisfactory": "Data analyzed; conclusions supported.",
+        "strong": "Rigorous analysis; uncertainty and limitations addressed."
+      }
+    },
+    {
+      "id": "systems_implications",
+      "name": "Systems Thinking and Implications",
+      "weight": 0.25,
+      "descriptors": {
+        "incomplete": "No systems or implications discussed.",
+        "partial": "Mentioned but not developed.",
+        "satisfactory": "Systems context and implications considered.",
+        "strong": "Interconnections and implications clearly developed."
+      }
+    },
+    {
+      "id": "communication",
+      "name": "Scientific Communication",
+      "weight": 0.15,
+      "descriptors": {
+        "incomplete": "Unclear; errors impede understanding.",
+        "partial": "Readable but gaps in clarity.",
+        "satisfactory": "Clear; conventions mostly correct.",
+        "strong": "Precise; format supports reproducibility."
+      }
+    },
+    {
+      "id": "citation",
+      "name": "Citation and Integrity",
+      "weight": 0.1,
+      "descriptors": {
+        "incomplete": "Citation missing or wrong.",
+        "partial": "Citation inconsistent.",
+        "satisfactory": "Sources cited; format mostly correct.",
+        "strong": "Correct citation; integrity maintained."
+      }
+    }
+  ],
+  "metadata": {
+    "source": "built-in",
+    "quality_score": 0.88,
+    "notes": "Environmental science; report/case study."
+  },
+  "quality_report": "Construct-aligned; observable.",
+  "warnings": [],
+  "confidence_score": 0.9
+}

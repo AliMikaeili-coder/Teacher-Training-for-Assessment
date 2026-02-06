@@ -1,0 +1,82 @@
+{
+  "rubric_id": "chemistry_lab_higher_ed",
+  "rubric_name": "Chemistry Lab Report — Higher Ed",
+  "context_metadata": {
+    "task_type": "chemistry lab report",
+    "grade_or_level": "College / University",
+    "subject": "Chemistry",
+    "expected_length_or_time": "3–6 pages",
+    "special_requirements": "Abstract, intro, method, results, discussion; units and uncertainty"
+  },
+  "performance_levels": [
+    { "id": "unsatisfactory", "name": "Unsatisfactory" },
+    { "id": "satisfactory", "name": "Satisfactory" },
+    { "id": "good", "name": "Good" },
+    { "id": "excellent", "name": "Excellent" }
+  ],
+  "criteria": [
+    {
+      "id": "purpose_method",
+      "name": "Purpose and Method",
+      "weight": 0.2,
+      "descriptors": {
+        "unsatisfactory": "Purpose unclear; procedure not repeatable.",
+        "satisfactory": "Purpose stated; procedure described but incomplete.",
+        "good": "Clear purpose; procedure is repeatable with materials.",
+        "excellent": "Precise purpose; procedure includes safety and uncertainty."
+      }
+    },
+    {
+      "id": "data",
+      "name": "Data and Results",
+      "weight": 0.25,
+      "descriptors": {
+        "unsatisfactory": "Data missing or disorganized; no units.",
+        "satisfactory": "Data present; units or uncertainty incomplete.",
+        "good": "Data organized; units and uncertainty reported.",
+        "excellent": "Complete data; appropriate figures/tables; uncertainty addressed."
+      }
+    },
+    {
+      "id": "analysis",
+      "name": "Analysis and Discussion",
+      "weight": 0.3,
+      "descriptors": {
+        "unsatisfactory": "No analysis; conclusion not supported.",
+        "satisfactory": "Basic analysis; discussion thin or off-topic.",
+        "good": "Analysis supports conclusion; sources of error considered.",
+        "excellent": "Rigorous analysis; error and limitations discussed; context given."
+      }
+    },
+    {
+      "id": "communication",
+      "name": "Scientific Communication",
+      "weight": 0.15,
+      "descriptors": {
+        "unsatisfactory": "Unclear; notation or units wrong.",
+        "satisfactory": "Readable; some notation errors.",
+        "good": "Clear; chemical notation and units correct.",
+        "excellent": "Precise; format supports reproducibility."
+      }
+    },
+    {
+      "id": "citation",
+      "name": "Citation and Integrity",
+      "weight": 0.1,
+      "descriptors": {
+        "unsatisfactory": "No citation; integrity concerns.",
+        "satisfactory": "Citation inconsistent.",
+        "good": "Sources cited; format mostly correct.",
+        "excellent": "Correct citation; collaborative work acknowledged."
+      }
+    }
+  ],
+  "metadata": {
+    "source": "built-in",
+    "quality_score": 0.89,
+    "notes": "College chemistry lab report."
+  },
+  "quality_report": "Construct-aligned; observable.",
+  "warnings": [],
+  "confidence_score": 0.91
+}

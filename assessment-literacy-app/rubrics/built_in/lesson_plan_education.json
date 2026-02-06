@@ -1,0 +1,82 @@
+{
+  "rubric_id": "lesson_plan_education",
+  "rubric_name": "Lesson Plan / Teaching Design",
+  "context_metadata": {
+    "task_type": "lesson plan or teaching design",
+    "grade_or_level": "College / University (Education)",
+    "subject": "Education",
+    "expected_length_or_time": "2–5 pages",
+    "special_requirements": "Objectives, alignment, differentiation, assessment"
+  },
+  "performance_levels": [
+    { "id": "beginning", "name": "Beginning" },
+    { "id": "developing", "name": "Developing" },
+    { "id": "proficient", "name": "Proficient" },
+    { "id": "distinguished", "name": "Distinguished" }
+  ],
+  "criteria": [
+    {
+      "id": "objectives",
+      "name": "Learning Objectives",
+      "weight": 0.25,
+      "descriptors": {
+        "beginning": "Objectives missing or not measurable.",
+        "developing": "Objectives stated but vague or misaligned.",
+        "proficient": "Clear, measurable objectives; aligned with standards.",
+        "distinguished": "Objectives are specific, measurable, and well-aligned."
+      }
+    },
+    {
+      "id": "design",
+      "name": "Instructional Design",
+      "weight": 0.25,
+      "descriptors": {
+        "beginning": "Activities not described or not aligned.",
+        "developing": "Activities present; sequence or alignment weak.",
+        "proficient": "Logical sequence; activities support objectives.",
+        "distinguished": "Purposeful design; differentiation and engagement considered."
+      }
+    },
+    {
+      "id": "assessment",
+      "name": "Assessment",
+      "weight": 0.25,
+      "descriptors": {
+        "beginning": "Assessment missing or not linked to objectives.",
+        "developing": "Assessment described but not fully aligned.",
+        "proficient": "Assessment aligned with objectives; formative/sumulative considered.",
+        "distinguished": "Assessment plan is clear, aligned, and actionable."
+      }
+    },
+    {
+      "id": "reflection",
+      "name": "Reflection and Rationale",
+      "weight": 0.15,
+      "descriptors": {
+        "beginning": "No rationale or reflection.",
+        "developing": "Minimal rationale.",
+        "proficient": "Rationale for choices; reflection on implementation.",
+        "distinguished": "Evidence-based rationale; reflection on diversity and equity."
+      }
+    },
+    {
+      "id": "conventions",
+      "name": "Clarity and Conventions",
+      "weight": 0.1,
+      "descriptors": {
+        "beginning": "Unclear; many errors.",
+        "developing": "Generally clear; several errors.",
+        "proficient": "Clear; few errors.",
+        "distinguished": "Professional; supports usability."
+      }
+    }
+  ],
+  "metadata": {
+    "source": "built-in",
+    "quality_score": 0.88,
+    "notes": "Education lesson plan; beginning-to-distinguished levels."
+  },
+  "quality_report": "Construct-aligned; observable.",
+  "warnings": [],
+  "confidence_score": 0.9
+}

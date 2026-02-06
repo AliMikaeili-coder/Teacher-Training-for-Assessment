@@ -1,0 +1,82 @@
+{
+  "rubric_id": "philosophy_argument_higher_ed",
+  "rubric_name": "Philosophy Argument — Higher Ed",
+  "context_metadata": {
+    "task_type": "philosophy paper / argumentative essay",
+    "grade_or_level": "College / University",
+    "subject": "Philosophy",
+    "expected_length_or_time": "3–6 pages",
+    "special_requirements": "Thesis, argument, objection, reply; clarity and precision"
+  },
+  "performance_levels": [
+    { "id": "f", "name": "F" },
+    { "id": "c", "name": "C" },
+    { "id": "b", "name": "B" },
+    { "id": "a", "name": "A" }
+  ],
+  "criteria": [
+    {
+      "id": "thesis",
+      "name": "Thesis and Clarity",
+      "weight": 0.25,
+      "descriptors": {
+        "f": "No clear thesis or position.",
+        "c": "Thesis present but vague or not arguable.",
+        "b": "Clear, arguable thesis; position is identifiable.",
+        "a": "Precise thesis; scope and stakes are clear."
+      }
+    },
+    {
+      "id": "argument",
+      "name": "Argument and Reasoning",
+      "weight": 0.3,
+      "descriptors": {
+        "f": "No argument or reasoning.",
+        "c": "Argument incomplete or invalid in key steps.",
+        "b": "Argument is valid and supports thesis; steps are clear.",
+        "a": "Rigorous argument; premises and inference are explicit and defensible."
+      }
+    },
+    {
+      "id": "objection_reply",
+      "name": "Objection and Reply",
+      "weight": 0.25,
+      "descriptors": {
+        "f": "No objection or reply.",
+        "c": "Objection or reply present but weak or off-point.",
+        "b": "Relevant objection considered; reply is offered.",
+        "a": "Strong objection; reply strengthens or refines position."
+      }
+    },
+    {
+      "id": "texts",
+      "name": "Use of Course Material",
+      "weight": 0.1,
+      "descriptors": {
+        "f": "Texts or concepts misused or ignored.",
+        "c": "Texts cited but not accurately or relevantly.",
+        "b": "Accurate use of texts/concepts to support argument.",
+        "a": "Texts used with precision; interpretation is defensible."
+      }
+    },
+    {
+      "id": "conventions",
+      "name": "Clarity and Conventions",
+      "weight": 0.1,
+      "descriptors": {
+        "f": "Unclear; many errors.",
+        "c": "Generally clear; several errors.",
+        "b": "Clear; few errors; citation correct.",
+        "a": "Precise prose; conventions support readability."
+      }
+    }
+  ],
+  "metadata": {
+    "source": "built-in",
+    "quality_score": 0.91,
+    "notes": "Philosophy argument; thesis, argument, objection, reply."
+  },
+  "quality_report": "Construct-aligned; observable.",
+  "warnings": [],
+  "confidence_score": 0.92
+}

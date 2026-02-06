@@ -1,0 +1,82 @@
+{
+  "rubric_id": "literary_analysis_higher_ed",
+  "rubric_name": "Literary Analysis — Higher Ed",
+  "context_metadata": {
+    "task_type": "literary analysis essay",
+    "grade_or_level": "College / University",
+    "subject": "English Literature",
+    "expected_length_or_time": "4–6 pages",
+    "special_requirements": "Interpretive thesis, textual evidence, analysis of craft and theme"
+  },
+  "performance_levels": [
+    { "id": "introductory", "name": "Introductory" },
+    { "id": "developing", "name": "Developing" },
+    { "id": "proficient", "name": "Proficient" },
+    { "id": "sophisticated", "name": "Sophisticated" }
+  ],
+  "criteria": [
+    {
+      "id": "thesis",
+      "name": "Interpretive Thesis",
+      "weight": 0.25,
+      "descriptors": {
+        "introductory": "No clear thesis or thesis is summary only.",
+        "developing": "Thesis present but vague or not interpretive.",
+        "proficient": "Clear interpretive thesis about the text.",
+        "sophisticated": "Nuanced thesis; goes beyond obvious interpretation."
+      }
+    },
+    {
+      "id": "evidence",
+      "name": "Textual Evidence",
+      "weight": 0.25,
+      "descriptors": {
+        "introductory": "Little or no quotation; evidence not tied to claim.",
+        "developing": "Some quotes; weak connection to thesis.",
+        "proficient": "Relevant quotations integrated and cited.",
+        "sophisticated": "Well-chosen evidence; quoted and analyzed effectively."
+      }
+    },
+    {
+      "id": "analysis",
+      "name": "Analysis of Craft or Theme",
+      "weight": 0.25,
+      "descriptors": {
+        "introductory": "Summarizes only; no analysis.",
+        "developing": "Some analysis; may rely on plot summary.",
+        "proficient": "Analyzes how author's choices create meaning.",
+        "sophisticated": "Sustained analysis; connects craft to theme and effect."
+      }
+    },
+    {
+      "id": "organization",
+      "name": "Organization",
+      "weight": 0.15,
+      "descriptors": {
+        "introductory": "Disorganized; hard to follow.",
+        "developing": "Basic structure; transitions weak.",
+        "proficient": "Logical structure; clear topic sentences.",
+        "sophisticated": "Purposeful structure; argument builds coherently."
+      }
+    },
+    {
+      "id": "conventions",
+      "name": "Conventions",
+      "weight": 0.1,
+      "descriptors": {
+        "introductory": "Frequent errors; citation missing or wrong.",
+        "developing": "Several errors; citation inconsistent.",
+        "proficient": "Few errors; citations correct.",
+        "sophisticated": "Consistent control; MLA or required style."
+      }
+    }
+  ],
+  "metadata": {
+    "source": "built-in",
+    "quality_score": 0.9,
+    "notes": "College literary analysis; humanities-level progression."
+  },
+  "quality_report": "Construct-aligned; observable descriptors.",
+  "warnings": [],
+  "confidence_score": 0.92
+}

@@ -1,0 +1,82 @@
+{
+  "rubric_id": "media_critique_communications",
+  "rubric_name": "Media Critique — Communications",
+  "context_metadata": {
+    "task_type": "media or film critique / analysis",
+    "grade_or_level": "College / University",
+    "subject": "Communications / Media Studies",
+    "expected_length_or_time": "2–5 pages",
+    "special_requirements": "Theory application, textual analysis, argument"
+  },
+  "performance_levels": [
+    { "id": "emerging", "name": "Emerging" },
+    { "id": "developing", "name": "Developing" },
+    { "id": "proficient", "name": "Proficient" },
+    { "id": "advanced", "name": "Advanced" }
+  ],
+  "criteria": [
+    {
+      "id": "argument",
+      "name": "Argument and Thesis",
+      "weight": 0.25,
+      "descriptors": {
+        "emerging": "No clear argument or thesis.",
+        "developing": "Thesis present but vague or descriptive only.",
+        "proficient": "Clear argument about the media text.",
+        "advanced": "Nuanced argument; connects to broader questions."
+      }
+    },
+    {
+      "id": "analysis",
+      "name": "Textual / Media Analysis",
+      "weight": 0.3,
+      "descriptors": {
+        "emerging": "Little or no analysis; summary only.",
+        "developing": "Some analysis; underdeveloped.",
+        "proficient": "Specific elements analyzed; evidence from text.",
+        "advanced": "Sustained analysis; form and meaning integrated."
+      }
+    },
+    {
+      "id": "theory",
+      "name": "Use of Theory or Concepts",
+      "weight": 0.25,
+      "descriptors": {
+        "emerging": "No theory or misapplied.",
+        "developing": "Concepts mentioned; application weak.",
+        "proficient": "Concepts applied to support argument.",
+        "advanced": "Theory used to extend and complicate analysis."
+      }
+    },
+    {
+      "id": "organization",
+      "name": "Organization",
+      "weight": 0.1,
+      "descriptors": {
+        "emerging": "Disorganized.",
+        "developing": "Basic structure.",
+        "proficient": "Logical structure; clear flow.",
+        "advanced": "Purposeful structure."
+      }
+    },
+    {
+      "id": "conventions",
+      "name": "Conventions",
+      "weight": 0.1,
+      "descriptors": {
+        "emerging": "Frequent errors.",
+        "developing": "Several errors.",
+        "proficient": "Few errors.",
+        "advanced": "Consistent control."
+      }
+    }
+  ],
+  "metadata": {
+    "source": "built-in",
+    "quality_score": 0.88,
+    "notes": "Media critique; communications discipline."
+  },
+  "quality_report": "Construct-aligned; observable.",
+  "warnings": [],
+  "confidence_score": 0.9
+}

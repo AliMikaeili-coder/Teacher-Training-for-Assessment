@@ -1,0 +1,82 @@
+{
+  "rubric_id": "qualitative_research_sociology",
+  "rubric_name": "Qualitative Research / Sociology",
+  "context_metadata": {
+    "task_type": "qualitative analysis or research paper",
+    "grade_or_level": "College / University",
+    "subject": "Sociology / Social Science",
+    "expected_length_or_time": "5–15 pages",
+    "special_requirements": "Theoretical framework, method, themes, reflexivity"
+  },
+  "performance_levels": [
+    { "id": "limited", "name": "Limited" },
+    { "id": "adequate", "name": "Adequate" },
+    { "id": "strong", "name": "Strong" },
+    { "id": "exceptional", "name": "Exceptional" }
+  ],
+  "criteria": [
+    {
+      "id": "framework",
+      "name": "Theoretical Framework",
+      "weight": 0.2,
+      "descriptors": {
+        "limited": "No clear framework or misapplied.",
+        "adequate": "Framework stated; connection to analysis weak.",
+        "strong": "Framework guides research question and analysis.",
+        "exceptional": "Framework integrated; alternatives considered."
+      }
+    },
+    {
+      "id": "method",
+      "name": "Method and Rigor",
+      "weight": 0.25,
+      "descriptors": {
+        "limited": "Method unclear or inappropriate.",
+        "adequate": "Method described; rigor limited.",
+        "strong": "Method is appropriate and transparent; trustworthiness addressed.",
+        "exceptional": "Rigorous method; credibility, transferability considered."
+      }
+    },
+    {
+      "id": "analysis",
+      "name": "Analysis and Themes",
+      "weight": 0.3,
+      "descriptors": {
+        "limited": "No analysis or themes; description only.",
+        "adequate": "Themes identified; analysis superficial.",
+        "strong": "Themes supported by data; analysis is clear.",
+        "exceptional": "Nuanced analysis; data used to develop and complicate themes."
+      }
+    },
+    {
+      "id": "reflexivity",
+      "name": "Reflexivity and Ethics",
+      "weight": 0.15,
+      "descriptors": {
+        "limited": "No reflexivity or ethics discussed.",
+        "adequate": "Mentioned but not integrated.",
+        "strong": "Positionality and ethics addressed.",
+        "exceptional": "Reflexivity strengthens interpretation; ethics integrated."
+      }
+    },
+    {
+      "id": "conventions",
+      "name": "Clarity and Citation",
+      "weight": 0.1,
+      "descriptors": {
+        "limited": "Unclear; citation wrong.",
+        "adequate": "Generally clear; citation inconsistent.",
+        "strong": "Clear; citation correct.",
+        "exceptional": "Professional standard throughout."
+      }
+    }
+  ],
+  "metadata": {
+    "source": "built-in",
+    "quality_score": 0.89,
+    "notes": "Qualitative research; sociology/social science levels."
+  },
+  "quality_report": "Construct-aligned; observable.",
+  "warnings": [],
+  "confidence_score": 0.9
+}

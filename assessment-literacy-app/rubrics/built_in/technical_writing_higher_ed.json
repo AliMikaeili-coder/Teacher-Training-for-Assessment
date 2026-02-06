@@ -1,0 +1,82 @@
+{
+  "rubric_id": "technical_writing_higher_ed",
+  "rubric_name": "Technical Writing — Higher Ed",
+  "context_metadata": {
+    "task_type": "technical report, proposal, or documentation",
+    "grade_or_level": "College / University",
+    "subject": "Engineering, CS, or Technical",
+    "expected_length_or_time": "3–10 pages (varies)",
+    "special_requirements": "Audience-appropriate; structure; figures/tables; clarity"
+  },
+  "performance_levels": [
+    { "id": "unsatisfactory", "name": "Unsatisfactory" },
+    { "id": "satisfactory", "name": "Satisfactory" },
+    { "id": "good", "name": "Good" },
+    { "id": "excellent", "name": "Excellent" }
+  ],
+  "criteria": [
+    {
+      "id": "purpose_audience",
+      "name": "Purpose and Audience",
+      "weight": 0.2,
+      "descriptors": {
+        "unsatisfactory": "Purpose or audience unclear.",
+        "satisfactory": "Purpose stated; audience may be vague.",
+        "good": "Clear purpose and audience; document matches both.",
+        "excellent": "Purpose and audience drive structure and tone throughout."
+      }
+    },
+    {
+      "id": "content",
+      "name": "Technical Content",
+      "weight": 0.3,
+      "descriptors": {
+        "unsatisfactory": "Content incomplete, wrong, or irrelevant.",
+        "satisfactory": "Content present but incomplete or unclear.",
+        "good": "Accurate, sufficient content for purpose.",
+        "excellent": "Complete, accurate content; appropriate depth and scope."
+      }
+    },
+    {
+      "id": "organization",
+      "name": "Organization and Structure",
+      "weight": 0.2,
+      "descriptors": {
+        "unsatisfactory": "Disorganized; hard to navigate.",
+        "satisfactory": "Basic structure; headings or flow weak.",
+        "good": "Clear structure; headings and sections support use.",
+        "excellent": "Logical structure; easy to find information."
+      }
+    },
+    {
+      "id": "visuals",
+      "name": "Figures, Tables, and Formatting",
+      "weight": 0.15,
+      "descriptors": {
+        "unsatisfactory": "No or inappropriate visuals; formatting poor.",
+        "satisfactory": "Some visuals; labels or references incomplete.",
+        "good": "Figures/tables used appropriately; labeled and referenced.",
+        "excellent": "Visuals support text; consistent, professional format."
+      }
+    },
+    {
+      "id": "clarity",
+      "name": "Clarity and Conventions",
+      "weight": 0.15,
+      "descriptors": {
+        "unsatisfactory": "Unclear; many errors.",
+        "satisfactory": "Generally clear; several errors.",
+        "good": "Clear prose; few errors; consistent style.",
+        "excellent": "Precise, concise; conventions support readability."
+      }
+    }
+  ],
+  "metadata": {
+    "source": "built-in",
+    "quality_score": 0.9,
+    "notes": "Technical writing; audience, content, structure."
+  },
+  "quality_report": "Construct-aligned; observable.",
+  "warnings": [],
+  "confidence_score": 0.91
+}

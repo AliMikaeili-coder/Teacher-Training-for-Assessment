@@ -1,0 +1,82 @@
+{
+  "rubric_id": "nursing_reflection_higher_ed",
+  "rubric_name": "Nursing Clinical Reflection — Higher Ed",
+  "context_metadata": {
+    "task_type": "clinical reflection or reflective practice",
+    "grade_or_level": "College / Nursing program",
+    "subject": "Nursing",
+    "expected_length_or_time": "2–4 pages",
+    "special_requirements": "Confidentiality; link to standards; no patient identifiers"
+  },
+  "performance_levels": [
+    { "id": "unsatisfactory", "name": "Unsatisfactory" },
+    { "id": "satisfactory", "name": "Satisfactory" },
+    { "id": "good", "name": "Good" },
+    { "id": "excellent", "name": "Excellent" }
+  ],
+  "criteria": [
+    {
+      "id": "description",
+      "name": "Description of Experience",
+      "weight": 0.2,
+      "descriptors": {
+        "unsatisfactory": "Experience not described or irrelevant.",
+        "satisfactory": "Basic description; context or detail missing.",
+        "good": "Clear description of situation; context provided.",
+        "excellent": "Specific, relevant description; maintains confidentiality."
+      }
+    },
+    {
+      "id": "reflection",
+      "name": "Reflection and Insight",
+      "weight": 0.3,
+      "descriptors": {
+        "unsatisfactory": "No reflection; description only.",
+        "satisfactory": "Surface reflection; limited insight.",
+        "good": "Reflection on actions and learning; insight demonstrated.",
+        "excellent": "Critical reflection; considers alternatives and growth."
+      }
+    },
+    {
+      "id": "standards",
+      "name": "Connection to Practice Standards",
+      "weight": 0.25,
+      "descriptors": {
+        "unsatisfactory": "No link to standards or competencies.",
+        "satisfactory": "Standards mentioned but not applied.",
+        "good": "Clear connection to standards or competencies.",
+        "excellent": "Explicit link to standards; implications for practice discussed."
+      }
+    },
+    {
+      "id": "future",
+      "name": "Application to Future Practice",
+      "weight": 0.15,
+      "descriptors": {
+        "unsatisfactory": "No application to future practice.",
+        "satisfactory": "Vague or generic next steps.",
+        "good": "Concrete next steps or goals identified.",
+        "excellent": "Specific, actionable plan for future practice."
+      }
+    },
+    {
+      "id": "communication",
+      "name": "Professional Communication",
+      "weight": 0.1,
+      "descriptors": {
+        "unsatisfactory": "Unclear; confidentiality breached or at risk.",
+        "satisfactory": "Generally clear; no identifiers.",
+        "good": "Clear, professional; confidentiality maintained.",
+        "excellent": "Precise, professional; conventions support clarity."
+      }
+    }
+  ],
+  "metadata": {
+    "source": "built-in",
+    "quality_score": 0.9,
+    "notes": "Nursing clinical reflection; confidentiality required."
+  },
+  "quality_report": "Construct-aligned; observable; ethics considered.",
+  "warnings": [],
+  "confidence_score": 0.91
+}

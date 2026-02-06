@@ -1,0 +1,84 @@
+{
+  "rubric_id": "historical_analysis_social_studies",
+  "rubric_name": "Historical Analysis — Social Studies",
+  "context_metadata": {
+    "task_type": "historical analysis / DBQ-style response",
+    "grade_or_level": "College / University",
+    "subject": "Social Studies / History",
+    "expected_length_or_time": "2–4 pages or 30–45 min",
+    "special_requirements": "Use of sources; claim; evidence; may include context and sourcing"
+  },
+  "performance_levels": [
+    { "id": "beginning", "name": "Beginning" },
+    { "id": "developing", "name": "Developing" },
+    { "id": "proficient", "name": "Proficient" },
+    { "id": "advanced", "name": "Advanced" }
+  ],
+  "criteria": [
+    {
+      "id": "claim",
+      "name": "Claim / Argument",
+      "weight": 0.25,
+      "descriptors": {
+        "beginning": "No claim or argument stated.",
+        "developing": "Claim is vague or not historical.",
+        "proficient": "Clear, historical claim; argument is sustained.",
+        "advanced": "Nuanced claim; argument addresses complexity and change over time."
+      }
+    },
+    {
+      "id": "evidence",
+      "name": "Use of Evidence",
+      "weight": 0.3,
+      "descriptors": {
+        "beginning": "No evidence from sources or evidence irrelevant.",
+        "developing": "Some evidence; not clearly linked to claim.",
+        "proficient": "Relevant evidence from sources; supports claim.",
+        "advanced": "Evidence used to support and complicate argument; sourcing when relevant."
+      }
+    },
+    {
+      "id": "context",
+      "name": "Historical Context",
+      "weight": 0.2,
+      "descriptors": {
+        "beginning": "No sense of time, place, or context.",
+        "developing": "Context mentioned but underdeveloped.",
+        "proficient": "Appropriate historical context; supports argument.",
+        "advanced": "Context is specific and used to strengthen analysis."
+      }
+    },
+    {
+      "id": "organization",
+      "name": "Organization and Clarity",
+      "weight": 0.15,
+      "descriptors": {
+        "beginning": "Disorganized; hard to follow.",
+        "developing": "Basic structure; transitions weak.",
+        "proficient": "Logical organization; clear transitions.",
+        "advanced": "Purposeful structure; argument builds clearly."
+      }
+    },
+    {
+      "id": "conventions",
+      "name": "Conventions and Citation",
+      "weight": 0.1,
+      "descriptors": {
+        "beginning": "Many errors; no citation.",
+        "developing": "Several errors; citation inconsistent.",
+        "proficient": "Few errors; sources cited when required.",
+        "advanced": "Consistent conventions; appropriate citation."
+      }
+    }
+  ],
+  "metadata": {
+    "source": "built-in",
+    "created_date": "2025-01-01T00:00:00Z",
+    "modified_date": "2025-01-01T00:00:00Z",
+    "quality_score": 0.89,
+    "notes": "Historical analysis; claim, evidence, context."
+  },
+  "quality_report": "Construct-aligned; observable; 4–6 criteria.",
+  "warnings": [],
+  "confidence_score": 0.91
+}

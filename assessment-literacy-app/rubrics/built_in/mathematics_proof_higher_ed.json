@@ -1,0 +1,71 @@
+{
+  "rubric_id": "mathematics_proof_higher_ed",
+  "rubric_name": "Mathematics Proof / Problem-Solving",
+  "context_metadata": {
+    "task_type": "proof or extended problem-solving",
+    "grade_or_level": "College / University",
+    "subject": "Mathematics",
+    "expected_length_or_time": "1–3 pages",
+    "special_requirements": "Rigorous reasoning, clear notation, complete justification"
+  },
+  "performance_levels": [
+    { "id": "insufficient", "name": "Insufficient" },
+    { "id": "partial", "name": "Partial" },
+    { "id": "adequate", "name": "Adequate" },
+    { "id": "complete", "name": "Complete" }
+  ],
+  "criteria": [
+    {
+      "id": "understanding",
+      "name": "Understanding",
+      "weight": 0.25,
+      "descriptors": {
+        "insufficient": "Problem or claim not understood; wrong approach.",
+        "partial": "Partial understanding; approach has gaps.",
+        "adequate": "Problem understood; reasonable approach chosen.",
+        "complete": "Full understanding; approach is appropriate and efficient."
+      }
+    },
+    {
+      "id": "reasoning",
+      "name": "Logical Reasoning",
+      "weight": 0.35,
+      "descriptors": {
+        "insufficient": "No valid reasoning or proof.",
+        "partial": "Some valid steps; logic incomplete or flawed.",
+        "adequate": "Reasoning is valid and mostly complete.",
+        "complete": "Proof or solution is rigorous and complete."
+      }
+    },
+    {
+      "id": "notation",
+      "name": "Notation and Clarity",
+      "weight": 0.2,
+      "descriptors": {
+        "insufficient": "Notation wrong or missing; unclear.",
+        "partial": "Notation sometimes correct; clarity inconsistent.",
+        "adequate": "Correct notation; steps are clear.",
+        "complete": "Precise notation; presentation supports understanding."
+      }
+    },
+    {
+      "id": "correctness",
+      "name": "Correctness",
+      "weight": 0.2,
+      "descriptors": {
+        "insufficient": "Conclusion incorrect or missing.",
+        "partial": "Partial credit; significant errors.",
+        "adequate": "Conclusion correct; minor errors only.",
+        "complete": "Fully correct; form and conventions appropriate."
+      }
+    }
+  ],
+  "metadata": {
+    "source": "built-in",
+    "quality_score": 0.9,
+    "notes": "Math proof rubric; discipline-aligned level names."
+  },
+  "quality_report": "Construct-aligned; observable.",
+  "warnings": [],
+  "confidence_score": 0.92
+}

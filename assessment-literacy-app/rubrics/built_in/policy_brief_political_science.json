@@ -1,0 +1,82 @@
+{
+  "rubric_id": "policy_brief_political_science",
+  "rubric_name": "Policy Brief — Political Science",
+  "context_metadata": {
+    "task_type": "policy brief or memo",
+    "grade_or_level": "College / University",
+    "subject": "Political Science / Public Policy",
+    "expected_length_or_time": "2–4 pages",
+    "special_requirements": "Problem, options, recommendation; evidence-based; concise"
+  },
+  "performance_levels": [
+    { "id": "below_standard", "name": "Below Standard" },
+    { "id": "meets_standard", "name": "Meets Standard" },
+    { "id": "exceeds_standard", "name": "Exceeds Standard" },
+    { "id": "outstanding", "name": "Outstanding" }
+  ],
+  "criteria": [
+    {
+      "id": "problem",
+      "name": "Problem Definition",
+      "weight": 0.2,
+      "descriptors": {
+        "below_standard": "Problem unclear or not policy-relevant.",
+        "meets_standard": "Problem stated; context given.",
+        "exceeds_standard": "Problem clearly framed; stakes and stakeholders identified.",
+        "outstanding": "Problem framed with evidence; scope and constraints clear."
+      }
+    },
+    {
+      "id": "options",
+      "name": "Options and Analysis",
+      "weight": 0.3,
+      "descriptors": {
+        "below_standard": "No options or analysis.",
+        "meets_standard": "Options presented; analysis thin.",
+        "exceeds_standard": "Options analyzed; criteria and trade-offs discussed.",
+        "outstanding": "Rigorous comparison; feasibility and equity considered."
+      }
+    },
+    {
+      "id": "recommendation",
+      "name": "Recommendation",
+      "weight": 0.25,
+      "descriptors": {
+        "below_standard": "No recommendation or unsupported.",
+        "meets_standard": "Recommendation stated; support limited.",
+        "exceeds_standard": "Recommendation is clear and evidence-based.",
+        "outstanding": "Recommendation is actionable and well-justified."
+      }
+    },
+    {
+      "id": "concision",
+      "name": "Concision and Clarity",
+      "weight": 0.15,
+      "descriptors": {
+        "below_standard": "Unclear or verbose.",
+        "meets_standard": "Readable; could be tighter.",
+        "exceeds_standard": "Concise; structure supports quick reading.",
+        "outstanding": "Professional brief style; key points accessible."
+      }
+    },
+    {
+      "id": "conventions",
+      "name": "Conventions and Citation",
+      "weight": 0.1,
+      "descriptors": {
+        "below_standard": "Errors; citation missing.",
+        "meets_standard": "Generally correct.",
+        "exceeds_standard": "Few errors; sources cited.",
+        "outstanding": "Consistent; citation correct."
+      }
+    }
+  ],
+  "metadata": {
+    "source": "built-in",
+    "quality_score": 0.88,
+    "notes": "Policy brief; political science / public policy."
+  },
+  "quality_report": "Construct-aligned; observable.",
+  "warnings": [],
+  "confidence_score": 0.9
+}

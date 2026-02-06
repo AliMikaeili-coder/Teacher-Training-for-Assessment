@@ -1,0 +1,84 @@
+{
+  "rubric_id": "oral_presentation_general",
+  "rubric_name": "Oral Presentation — General",
+  "context_metadata": {
+    "task_type": "oral presentation",
+    "grade_or_level": "College / University",
+    "subject": "Cross-curricular",
+    "expected_length_or_time": "3–10 minutes (varies)",
+    "special_requirements": "Content, organization, delivery, visual aids optional"
+  },
+  "performance_levels": [
+    { "id": "needs_improvement", "name": "Needs Improvement" },
+    { "id": "satisfactory", "name": "Satisfactory" },
+    { "id": "good", "name": "Good" },
+    { "id": "excellent", "name": "Excellent" }
+  ],
+  "criteria": [
+    {
+      "id": "content",
+      "name": "Content",
+      "weight": 0.3,
+      "descriptors": {
+        "needs_improvement": "Content incomplete, inaccurate, or off-topic.",
+        "satisfactory": "Content adequate but thin or occasionally off-topic.",
+        "good": "Content accurate, relevant, and sufficient for purpose.",
+        "excellent": "Content is accurate, thorough, and well-suited to audience and purpose."
+      }
+    },
+    {
+      "id": "organization",
+      "name": "Organization",
+      "weight": 0.2,
+      "descriptors": {
+        "needs_improvement": "No clear structure; hard to follow.",
+        "satisfactory": "Some structure; intro or conclusion weak.",
+        "good": "Clear intro, body, conclusion; logical flow.",
+        "excellent": "Strong structure; transitions and pacing support understanding."
+      }
+    },
+    {
+      "id": "delivery",
+      "name": "Delivery",
+      "weight": 0.25,
+      "descriptors": {
+        "needs_improvement": "Inaudible, rushed, or monotone; little eye contact.",
+        "satisfactory": "Audible but pacing or eye contact limited.",
+        "good": "Clear pace and volume; eye contact; generally engaging.",
+        "excellent": "Confident delivery; sustained eye contact; pace and tone support message."
+      }
+    },
+    {
+      "id": "language",
+      "name": "Language and Conventions",
+      "weight": 0.15,
+      "descriptors": {
+        "needs_improvement": "Word choice or grammar often unclear.",
+        "satisfactory": "Generally clear; some errors or filler.",
+        "good": "Appropriate language; few errors.",
+        "excellent": "Precise language; conventions support clarity and credibility."
+      }
+    },
+    {
+      "id": "engagement",
+      "name": "Audience Engagement",
+      "weight": 0.1,
+      "descriptors": {
+        "needs_improvement": "Little attention to audience.",
+        "satisfactory": "Some awareness of audience.",
+        "good": "Appropriate for audience; holds attention.",
+        "excellent": "Purposefully engages audience; responsive to context."
+      }
+    }
+  ],
+  "metadata": {
+    "source": "built-in",
+    "created_date": "2025-01-01T00:00:00Z",
+    "modified_date": "2025-01-01T00:00:00Z",
+    "quality_score": 0.88,
+    "notes": "General oral presentation; content, organization, delivery."
+  },
+  "quality_report": "Construct-aligned; observable; single construct per criterion.",
+  "warnings": [],
+  "confidence_score": 0.9
+}
